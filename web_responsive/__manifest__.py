@@ -21,7 +21,6 @@
     "excludes": ["web_enterprise"],
     "assets": {
         "web.assets_backend": [
-            "/web_responsive/static/src/views/form/form_controller.esm.js",
             "/web_responsive/static/src/legacy/scss/web_responsive.scss",
             "/web_responsive/static/src/legacy/js/web_responsive.js",
             "/web_responsive/static/src/components/ui_context.esm.js",
